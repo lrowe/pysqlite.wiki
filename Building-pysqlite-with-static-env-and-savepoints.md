@@ -1,6 +1,6 @@
 Include the following in your buildout:
 
-``
+```
 [buildout]
 versions = versions
 parts = pysqlite
